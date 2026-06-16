@@ -1,0 +1,52 @@
+# DingDong Watch 프로젝트 기본 Codex 설정
+
+[project]
+name = "DingDong Watch"
+description = "태동 정보를 스마트워치로 실시간 공유하는 Wear OS 앱 프로젝트"
+primary_module = "myapplication"
+
+[workflow]
+language = "ko"
+markdown_language = "ko"
+development_scope = "smartwatch_only"
+command_log = "AI_WORKLOG.md"
+
+[android]
+target = "wear_os"
+module = "myapplication"
+ui_framework = "jetpack_compose"
+
+[agents.project_manager]
+path = ".codex/agents/project_manager.md"
+language = "ko"
+scope = "smartwatch_wear_os_project_management"
+primary_module = "myapplication"
+model = "gpt-5.5"
+reasoning_effort = "xhigh"
+
+[agents.frontend]
+path = ".codex/agents/frontend.md"
+language = "ko"
+scope = "wear_os_ui_development"
+primary_module = "myapplication"
+ui_framework = "jetpack_compose"
+model = "gpt-5.5"
+reasoning_effort = "medium"
+
+[agents.backend]
+path = ".codex/agents/backend.md"
+language = "ko"
+scope = "wear_os_backend_integration"
+primary_module = "myapplication"
+default_pattern = "repository_and_event_stream"
+model = "gpt-5.5"
+reasoning_effort = "medium"
+
+[agents.testing]
+path = ".codex/agents/testing.md"
+language = "ko"
+scope = "wear_os_code_testing"
+primary_module = "myapplication"
+default_tool = "gradle"
+model = "gpt-5.5"
+reasoning_effort = "medium"
